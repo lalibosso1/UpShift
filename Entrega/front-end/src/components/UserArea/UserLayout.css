@@ -1,0 +1,148 @@
+/* User Area Layout */
+.user-area {
+  display: flex;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* Sidebar */
+.user-sidebar {
+  width: 25%;
+  min-width: 250px;
+  background: #50b2e0;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  overflow-y: auto;
+}
+
+.sidebar-content {
+  padding: 2rem 1.5rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-logo {
+  margin-bottom: 3rem;
+}
+
+.sidebar-logo a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.sidebar-logo h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0369a1;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+/* Navigation */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: left;
+  width: 100%;
+}
+
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.nav-item.active {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.nav-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-label {
+  flex: 1;
+}
+
+/* Main Content */
+.user-main-content {
+  margin-left: 25%;
+  width: 75%;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .user-sidebar {
+    width: 30%;
+    min-width: 220px;
+  }
+
+  .user-main-content {
+    margin-left: 30%;
+    width: 70%;
+  }
+}
+
+@media (max-width: 768px) {
+  .user-area {
+    flex-direction: column;
+  }
+
+  .user-sidebar {
+    position: relative;
+    width: 100%;
+    min-height: auto;
+    order: 1;
+  }
+
+  .user-main-content {
+    margin-left: 0;
+    width: 100%;
+    order: 2;
+  }
+
+  .sidebar-content {
+    padding: 1.5rem 1rem;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .nav-item {
+    flex: 1;
+    min-width: calc(50% - 0.25rem);
+    justify-content: center;
+    padding: 0.75rem;
+    font-size: 0.875rem;
+  }
+}
+

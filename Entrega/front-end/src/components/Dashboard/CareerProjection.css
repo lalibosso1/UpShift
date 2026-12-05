@@ -1,0 +1,302 @@
+.career-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #50b2e0;
+  color: white;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.career-overview {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #50b2e0 0%, #0369a1 100%);
+  border-radius: 12px;
+  color: white;
+}
+
+.career-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.career-progress-section {
+  margin-top: 1rem;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.progress-percentage {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.career-progress-bar {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  height: 1.5rem;
+  overflow: hidden;
+}
+
+.career-progress-fill {
+  background: white;
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.career-path-visual {
+  margin-bottom: 2rem;
+}
+
+.career-path-visual h3 {
+  margin: 0 0 1.5rem 0;
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.path-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: relative;
+}
+
+.path-step {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #f9fafb;
+  position: relative;
+}
+
+.path-step.completed {
+  background: #d1fae5;
+}
+
+.path-step.current {
+  background: linear-gradient(135deg, #50b2e0 0%, #0369a1 100%);
+  color: white;
+  box-shadow: 0 4px 12px rgba(80, 178, 224, 0.4);
+}
+
+.step-circle {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+  border: 3px solid #50b2e0;
+}
+
+.path-step.completed .step-circle {
+  background: #10b981;
+  border-color: #10b981;
+  color: white;
+}
+
+.path-step.current .step-circle {
+  background: white;
+  border-color: white;
+  color: #50b2e0;
+}
+
+.step-info {
+  flex: 1;
+}
+
+.step-level {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.step-salary {
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+
+.path-connector {
+  position: absolute;
+  left: 2.5rem;
+  top: 4rem;
+  width: 2px;
+  height: 1rem;
+  background: #e5e7eb;
+}
+
+.path-connector.active {
+  background: #10b981;
+}
+
+.skills-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f9fafb;
+  border-radius: 12px;
+}
+
+.skills-acquired h4,
+.skills-missing h4 {
+  margin: 0 0 1rem 0;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-tag {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.skill-tag.acquired {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.skill-tag.missing {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.recommended-courses-section {
+  margin-bottom: 2rem;
+}
+
+.recommended-courses-section h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.courses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.course-recommendation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 10px;
+  border-left: 4px solid #50b2e0;
+}
+
+.course-info {
+  flex: 1;
+}
+
+.course-name {
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.25rem;
+}
+
+.course-gap {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.course-action-btn {
+  padding: 0.5rem 1rem;
+  background: #50b2e0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background 0.3s ease;
+}
+
+.course-action-btn:hover {
+  background: #0369a1;
+}
+
+.career-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 10px;
+}
+
+.stat-card.highlight {
+  background: linear-gradient(135deg, #50b2e0 0%, #0369a1 100%);
+  color: white;
+}
+
+.stat-card svg {
+  flex-shrink: 0;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-bottom: 0.25rem;
+}
+
+.stat-value {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .skills-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .path-step {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .path-connector {
+    display: none;
+  }
+  
+  .course-recommendation {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+}
+

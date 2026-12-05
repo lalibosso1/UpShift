@@ -1,0 +1,129 @@
+.hero-section {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-left {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.mood-display {
+  text-align: center;
+}
+
+.mood-emoji {
+  font-size: 4rem;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.mood-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.progress-display {
+  flex: 1;
+}
+
+.progress-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.progress-bar-container {
+  background: #f3f4f6;
+  border-radius: 12px;
+  height: 2rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #50b2e0 0%, #0369a1 100%);
+  height: 100%;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.5s ease;
+}
+
+.progress-bar span {
+  color: white;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.hero-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.ai-suggestion-card {
+  background: linear-gradient(135deg, #50b2e0 0%, #0369a1 100%);
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: white;
+  max-width: 500px;
+}
+
+.suggestion-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.suggestion-text {
+  margin: 0 0 1rem 0;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.suggestion-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .hero-left {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .mood-emoji {
+    font-size: 3rem;
+  }
+  
+  .ai-suggestion-card {
+    max-width: 100%;
+  }
+}
+

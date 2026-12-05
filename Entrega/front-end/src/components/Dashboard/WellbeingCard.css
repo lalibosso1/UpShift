@@ -1,0 +1,250 @@
+.wellbeing-icon {
+  color: #ec4899;
+}
+
+.wellbeing-status {
+  display: flex;
+  align-items: center;
+}
+
+.status-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.status-badge.equilibrado {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.ótimo {
+  background: #10b981;
+  color: white;
+}
+
+.status-badge.atenção {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.wellbeing-overview {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 100%);
+  border-radius: 12px;
+}
+
+.wellbeing-score {
+  flex-shrink: 0;
+}
+
+.score-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.score-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ec4899;
+}
+
+.score-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.wellbeing-recommendation {
+  flex: 1;
+}
+
+.wellbeing-recommendation p {
+  margin: 0;
+  color: #1f2937;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.wellbeing-tips {
+  margin-bottom: 2rem;
+}
+
+.tip-carousel {
+  margin-bottom: 1rem;
+}
+
+.tip-card {
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  border-left: 4px solid #ec4899;
+}
+
+.tip-icon {
+  margin-bottom: 1rem;
+  color: #ec4899;
+}
+
+.tip-content h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.tip-content p {
+  margin: 0 0 1rem 0;
+  color: #6b7280;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.tip-action-btn {
+  padding: 0.5rem 1rem;
+  background: #ec4899;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: background 0.3s ease;
+}
+
+.tip-action-btn:hover {
+  background: #db2777;
+}
+
+.tip-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.tip-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tip-dot.active {
+  background: #ec4899;
+  width: 24px;
+  border-radius: 4px;
+}
+
+.wellbeing-quick-actions {
+  margin-bottom: 2rem;
+}
+
+.wellbeing-quick-actions h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.quick-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+}
+
+.quick-action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.quick-action-btn:hover {
+  background: #ec4899;
+  border-color: #ec4899;
+  color: white;
+}
+
+.quick-action-btn svg {
+  color: #ec4899;
+}
+
+.quick-action-btn:hover svg {
+  color: white;
+}
+
+.wellbeing-alerts {
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 12px;
+}
+
+.wellbeing-alerts h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.alert-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.alert-item.info {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.alert-item.warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.alert-item svg {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+@media (max-width: 768px) {
+  .wellbeing-overview {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .quick-actions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
